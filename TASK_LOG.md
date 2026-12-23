@@ -2,8 +2,9 @@
 
 ## Current Status
 
-Published `v1.0.23+26` as the latest Android release with fresh-launch update
-checks. The earlier `v1.0.22+25` was published for controlled updater testing.
+Published `v1.0.24+27` as latest, a version-only release for testing the
+fresh-launch update dialog introduced in `v1.0.23+26`. The earlier
+`v1.0.22+25` was published for controlled updater testing.
 The operator subsequently reported that Automatic Update worked and local
 data was retained.
 
@@ -14,6 +15,8 @@ data was retained.
   asset SHA-256 against the local APK, and verified the public latest API.
 - Published `v1.0.23+26` after 89 Flutter tests and signing checks; verified
   public latest-release metadata and APK SHA-256/size again.
+- Published `v1.0.24+27` after 89 passing tests, signature continuity and
+  public latest-release APK SHA-256/size verification.
 
 ## Known Issues
 
@@ -25,7 +28,8 @@ data was retained.
 
 - Verify the updated device's installed version and remaining release smoke
   checks before wider distribution.
-- Install 1.0.23+26 and test the fresh-launch prompt against a later release.
+- Fully close and reopen 1.0.23+26 to test the fresh-launch prompt for
+  1.0.24+27. Verify installation and retained data on the device.
 
 ## Decisions
 
