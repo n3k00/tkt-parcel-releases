@@ -1,0 +1,7 @@
+*.apk
+*.jks
+*.keystore
+key.properties
+*.sqlite
+*.db
+*.zip
