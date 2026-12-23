@@ -17,19 +17,21 @@ data was retained.
   public latest-release metadata and APK SHA-256/size again.
 - Published `v1.0.24+27` after 89 passing tests, signature continuity and
   public latest-release APK SHA-256/size verification.
+- Operator reported that the launch update dialog appeared and the in-app
+  installation succeeded for the startup-dialog validation release.
 
 ## Known Issues
 
 - Operator-reported update passed; independent ADB version verification is
   pending because the connected device still reports 1.0.21+24.
-- Real-device fresh-launch update dialog validation remains pending.
+- Startup dialog and installation passed by operator report; independent
+  installed-version check and data retention for this update remain pending.
 
 ## Next Tasks
 
 - Verify the updated device's installed version and remaining release smoke
   checks before wider distribution.
-- Fully close and reopen 1.0.23+26 to test the fresh-launch prompt for
-  1.0.24+27. Verify installation and retained data on the device.
+- Confirm the updated device's 1.0.24+27 version and retained data.
 
 ## Decisions
 
