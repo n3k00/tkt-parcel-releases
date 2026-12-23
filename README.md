@@ -18,5 +18,6 @@ fixture APKs, signing keys, credentials, or database backups here.
   `RELEASE_CHECKLIST.md` before distribution.
 
 The first APK containing the updater must be installed manually. Later versions
-can be discovered from Settings > App Update or the optional daily check on Home.
+can be discovered from Settings > App Update or the optional check on Home.
+Starting with 1.0.23+26, Home checks once per fresh app launch instead of daily.
 Android still asks the user to confirm installation.
